@@ -40,6 +40,6 @@
     { "id": "", "name": "Wheel of Time Mod", "workshopId": "3251984526", "tag": "broken", "source": "coodsz-notes", "checked": "2026-10-26", "note": "Another big overhaul. It does not work together with Burning Empires, and big overhauls do not work in Coop on their own." }
   ],
   "community": [
-    { "id": "Bannerlord.Harmony", "name": "Harmony", "works": 1, "broken": 0, "lastReport": "2026-11-02" }
+    { "id": "Bannerlord.Harmony", "name": "Harmony", "works": 1, "broken": 0, "lastReport": "2026-11-02", "played": {"coop":"v0.1.6","game":"v1.4.8"} }
   ]
 }
